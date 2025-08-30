@@ -1,0 +1,20 @@
+version: 2
+
+seeds:
+  - name: ad_info
+    description: "Seeded table from CSV file 'ad_info.csv' containing ad information data."
+    columns:
+      - name: code
+        description: "Code identifier for ad characteristic."
+        tests:
+          - not_null
+          - unique
+
+  - name: catalog_info
+    description: "Seeded table from CSV file 'catalog_info.csv' containing catalog information data."
+    columns:
+      - name: code
+        description: "Code identifier for catalog characteristic."
+        tests:
+          - not_null
+          - unique
